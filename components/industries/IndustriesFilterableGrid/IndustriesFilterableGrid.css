@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Industries Filterable Grid Styles (components/IndustriesFilterableGrid.css)
+   ========================================================================== */
+.c-industries-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+

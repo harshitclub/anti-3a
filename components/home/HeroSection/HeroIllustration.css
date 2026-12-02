@@ -1,0 +1,19 @@
+/* ==========================================================================
+   Hero Illustration Component Styles (components/HeroIllustration.css)
+   ========================================================================== */
+.c-hero-art {
+  width: 100%;
+  max-width: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.c-hero-art__svg {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  display: block;
+  filter: drop-shadow(0 20px 30px rgba(15, 23, 42, 0.08));
+}
+

@@ -1,0 +1,204 @@
+/* ==========================================================================
+   CorporateTrainingPillars Component Stylesheet
+   Clean, Professional Corporate Grid — 4 Core Training Domains
+   ========================================================================== */
+
+.c-corp-pillars {
+  padding: 80px 0;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.c-corp-pillars__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.c-corp-pillars__header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 48px;
+}
+
+.c-corp-pillars__eyebrow {
+  display: inline-block;
+  font-family: var(--font-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  padding: 4px 10px;
+  border-radius: var(--border-radius-sm);
+  margin-bottom: 12px;
+  border: 1px solid var(--color-primary-subtle);
+}
+
+.c-corp-pillars__title {
+  font-family: var(--font-family-headline);
+  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+  font-weight: 800;
+  color: var(--text-headline);
+  line-height: 1.25;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+
+.c-corp-pillars__subhead {
+  font-size: var(--font-size-base);
+  color: var(--text-body);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* 4-Card Grid (2x2 Layout for High Readability) */
+.c-corp-pillars__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.c-corp-pillars__card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-md);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.c-corp-pillars__card:hover {
+  background: #ffffff;
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.c-corp-pillars__card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.c-corp-pillars__icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--border-radius-sm);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+.c-corp-pillars__card:hover .c-corp-pillars__icon-wrap {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary-subtle);
+}
+
+.c-corp-pillars__badge {
+  font-family: var(--font-family-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-brand-navy);
+  background: var(--color-brand-navy-light);
+  padding: 3px 8px;
+  border-radius: 2px;
+}
+
+.c-corp-pillars__card-title {
+  font-family: var(--font-family-headline);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text-headline);
+  margin: 0 0 10px;
+  line-height: 1.3;
+}
+
+.c-corp-pillars__card-desc {
+  font-size: 13.5px;
+  color: var(--text-body);
+  line-height: 1.6;
+  margin: 0 0 20px;
+}
+
+.c-corp-pillars__focus-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-headline);
+  margin-bottom: 10px;
+}
+
+.c-corp-pillars__focus-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.c-corp-pillars__focus-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-body);
+  line-height: 1.45;
+}
+
+.c-corp-pillars__check {
+  color: var(--color-brand-green);
+  font-weight: 800;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.c-corp-pillars__card-action {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-light);
+}
+
+.c-corp-pillars__action-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap var(--transition-fast);
+}
+
+.c-corp-pillars__action-link:hover {
+  gap: 10px;
+  color: var(--color-primary-hover);
+}
+
+/* Responsive adjustments */
+@media (max-width: 860px) {
+  .c-corp-pillars__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .c-corp-pillars {
+    padding: 60px 0;
+  }
+  .c-corp-pillars__card {
+    padding: 24px 20px;
+  }
+}

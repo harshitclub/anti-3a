@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Corporate Catalog Explorer Styles (components/CorporateCatalogExplorer.css)
+   ========================================================================== */
+.c-corporate-explorer {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+}
+

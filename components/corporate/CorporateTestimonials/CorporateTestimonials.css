@@ -1,0 +1,169 @@
+/* ==========================================================================
+   CorporateTestimonials Component Stylesheet
+   Pure Vanilla CSS — Sharp Geometric Aesthetic (2-4px radii)
+   Executive Light Background with Crisp Hairline Dividers
+   ========================================================================== */
+
+.c-corp-testimonials {
+  padding: 80px 0;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.c-corp-testimonials__container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.c-corp-testimonials__header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 50px;
+}
+
+.c-corp-testimonials__eyebrow {
+  display: inline-block;
+  font-family: var(--font-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  padding: 4px 10px;
+  border-radius: var(--border-radius-sm);
+  margin-bottom: 12px;
+  border: 1px solid var(--color-primary-subtle);
+}
+
+.c-corp-testimonials__title {
+  font-family: var(--font-family-headline);
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+  font-weight: 800;
+  color: var(--text-headline);
+  line-height: 1.2;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.c-corp-testimonials__subhead {
+  font-size: var(--font-size-base);
+  color: var(--text-body);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Testimonial Cards Grid */
+.c-corp-testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.c-corp-testimonials__card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-md);
+  padding: 32px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all var(--transition-fast);
+}
+
+.c-corp-testimonials__card:hover {
+  background: #ffffff;
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.c-corp-testimonials__quote-icon {
+  font-family: Georgia, serif;
+  font-size: 44px;
+  color: var(--color-primary);
+  line-height: 1;
+  margin-bottom: 12px;
+  opacity: 0.7;
+}
+
+.c-corp-testimonials__quote-text {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-headline);
+  font-style: italic;
+  margin: 0 0 24px;
+  flex-grow: 1;
+}
+
+/* Metric Result Highlight */
+.c-corp-testimonials__outcome-box {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--color-brand-green);
+  border-radius: var(--border-radius-sm);
+  padding: 10px 12px;
+  margin-bottom: 20px;
+}
+
+.c-corp-testimonials__outcome-label {
+  font-family: var(--font-family-mono);
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+}
+
+.c-corp-testimonials__outcome-value {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-headline);
+}
+
+/* Author block */
+.c-corp-testimonials__author-box {
+  border-top: 1px solid var(--border-light);
+  padding-top: 16px;
+}
+
+.c-corp-testimonials__author-name {
+  font-family: var(--font-family-headline);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-headline);
+}
+
+.c-corp-testimonials__author-role {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.c-corp-testimonials__author-company {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .c-corp-testimonials__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .c-corp-testimonials {
+    padding: 60px 0;
+  }
+  .c-corp-testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+}
+

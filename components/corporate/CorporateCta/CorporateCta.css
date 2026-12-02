@@ -1,0 +1,149 @@
+/* ==========================================================================
+   CorporateCta Component Stylesheet
+   Clean, Elegant Corporate Consultation Call to Action
+   ========================================================================== */
+
+.c-corp-cta {
+  background: linear-gradient(180deg, #0f1d38 0%, #0a1428 100%);
+  color: #ffffff;
+  padding: 70px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.c-corp-cta__container {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.c-corp-cta__eyebrow {
+  display: inline-block;
+  font-family: var(--font-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #93c5fd;
+  background: rgba(29, 78, 216, 0.2);
+  padding: 4px 10px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  margin-bottom: 16px;
+}
+
+.c-corp-cta__title {
+  font-family: var(--font-family-headline);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.c-corp-cta__subhead {
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin: 0 auto 32px;
+  max-width: 680px;
+}
+
+.c-corp-cta__actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.c-corp-cta__btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 13px 28px;
+  border-radius: var(--border-radius-sm);
+  text-decoration: none;
+  transition: background-color var(--transition-fast);
+}
+
+.c-corp-cta__btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.c-corp-cta__btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: transparent;
+  color: #e2e8f0;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 13px 24px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.c-corp-cta__btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+/* Contact Info */
+.c-corp-cta__contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-size: 13px;
+  color: #94a3b8;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 24px;
+}
+
+.c-corp-cta__contact-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.c-corp-cta__contact-label {
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.c-corp-cta__contact-link {
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.c-corp-cta__contact-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .c-corp-cta {
+    padding: 50px 0;
+  }
+  .c-corp-cta__actions {
+    flex-direction: column;
+  }
+  .c-corp-cta__btn-primary,
+  .c-corp-cta__btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+  .c-corp-cta__contact {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}

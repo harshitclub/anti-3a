@@ -1,0 +1,9 @@
+/* ==========================================================================
+   FAQ Accordion Component Styles (components/FaqAccordion.css)
+   ========================================================================== */
+.c-accordion {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+

@@ -1,0 +1,165 @@
+/* ==========================================================================
+   CorporateClientSegments Component Stylesheet
+   Pure Vanilla CSS — Sharp Geometric Aesthetic (2-4px radii)
+   Executive Light Background with Subtle #72ac43 Green Accents
+   ========================================================================== */
+
+.c-corp-segments {
+  padding: 80px 0;
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.c-corp-segments__container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.c-corp-segments__header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 50px;
+}
+
+.c-corp-segments__eyebrow {
+  display: inline-block;
+  font-family: var(--font-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-brand-navy);
+  background-color: var(--color-brand-navy-light);
+  padding: 4px 10px;
+  border-radius: var(--border-radius-sm);
+  margin-bottom: 12px;
+  border: 1px solid rgba(32, 93, 122, 0.2);
+}
+
+.c-corp-segments__title {
+  font-family: var(--font-family-headline);
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+  font-weight: 800;
+  color: var(--text-headline);
+  line-height: 1.2;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.c-corp-segments__subhead {
+  font-size: var(--font-size-base);
+  color: var(--text-body);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Segments Grid */
+.c-corp-segments__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.c-corp-segments__card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-md);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-fast);
+}
+
+.c-corp-segments__card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.c-corp-segments__card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.c-corp-segments__segment-badge {
+  font-family: var(--font-family-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+  border: 1px solid var(--color-primary-subtle);
+  padding: 3px 8px;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+
+.c-corp-segments__icon {
+  color: var(--text-muted);
+}
+
+.c-corp-segments__card-title {
+  font-family: var(--font-family-headline);
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text-headline);
+  margin: 0 0 10px;
+}
+
+.c-corp-segments__card-desc {
+  font-size: 13px;
+  color: var(--text-body);
+  line-height: 1.6;
+  margin: 0 0 20px;
+  flex-grow: 1;
+}
+
+/* Challenge vs Intervention block */
+.c-corp-segments__block {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-sm);
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+
+.c-corp-segments__block-label {
+  font-family: var(--font-family-mono);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.c-corp-segments__block-val {
+  font-size: 12px;
+  color: var(--text-headline);
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.c-corp-segments__block--intervention {
+  border-left: 3px solid var(--color-brand-green);
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .c-corp-segments__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .c-corp-segments {
+    padding: 60px 0;
+  }
+  .c-corp-segments__grid {
+    grid-template-columns: 1fr;
+  }
+}
+

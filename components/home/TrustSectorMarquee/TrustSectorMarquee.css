@@ -1,0 +1,184 @@
+/* ==========================================================================
+   TrustSectorMarquee Component Styles (components/home/TrustSectorMarquee/TrustSectorMarquee.css)
+   Clean, Understated, Professional Corporate Sector Directory
+   ========================================================================== */
+.c-trust {
+  position: relative;
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-light);
+  padding: 44px 0 48px;
+}
+
+@media (min-width: 768px) {
+  .c-trust {
+    padding: 56px 0 60px;
+  }
+}
+
+/* Header */
+.c-trust__header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+
+.c-trust__eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-brand-navy, #205d7a);
+  margin-bottom: 8px;
+}
+
+.c-trust__title {
+  font-family: var(--font-family-headline);
+  font-size: clamp(1.25rem, 1.8vw + 0.4rem, 1.7rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-headline);
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* 8-Card Clean Corporate Grid */
+.c-trust__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+@media (min-width: 560px) {
+  .c-trust__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c-trust__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+}
+
+/* Individual Sector Card */
+.c-trust__card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background-color: #ffffff;
+  border: 1px solid var(--border-light, #e2e8f0);
+  border-radius: var(--border-radius-sm, 2px);
+  text-decoration: none;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.c-trust__card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-brand-navy, #205d7a);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.c-trust__card:hover .c-trust__card-arrow {
+  color: var(--color-brand-green, #72ac43);
+  transform: translateX(3px);
+}
+
+/* Icon Box */
+.c-trust__card-icon-wrap {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 2px;
+  background-color: #f8fafc;
+  border: 1px solid var(--border-light, #e2e8f0);
+  color: var(--color-brand-navy, #205d7a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.c-trust__card:hover .c-trust__card-icon-wrap {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.c-trust__icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Card Content */
+.c-trust__card-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.c-trust__card-title {
+  font-family: var(--font-family-headline);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-headline);
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.c-trust__card-standard {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Arrow */
+.c-trust__card-arrow {
+  font-size: 14px;
+  font-weight: 700;
+  color: #94a3b8;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Minimalist Footer */
+.c-trust__footer {
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light, #e2e8f0);
+}
+
+.c-trust__footer-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.c-trust__footer-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.c-trust__footer-bullet {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--color-brand-green, #72ac43);
+}

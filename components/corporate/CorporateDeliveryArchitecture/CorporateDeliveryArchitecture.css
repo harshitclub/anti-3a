@@ -1,0 +1,136 @@
+/* ==========================================================================
+   CorporateDeliveryArchitecture Component Stylesheet
+   Clean, Professional Corporate Delivery Modalities
+   ========================================================================== */
+
+.c-corp-delivery {
+  padding: 80px 0;
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  position: relative;
+}
+
+.c-corp-delivery__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.c-corp-delivery__header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 48px;
+}
+
+.c-corp-delivery__eyebrow {
+  display: inline-block;
+  font-family: var(--font-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-brand-navy);
+  background-color: var(--color-brand-navy-light);
+  padding: 4px 10px;
+  border-radius: var(--border-radius-sm);
+  margin-bottom: 12px;
+  border: 1px solid rgba(32, 93, 122, 0.2);
+}
+
+.c-corp-delivery__title {
+  font-family: var(--font-family-headline);
+  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+  font-weight: 800;
+  color: var(--text-headline);
+  line-height: 1.25;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+
+.c-corp-delivery__subhead {
+  font-size: var(--font-size-base);
+  color: var(--text-body);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* 4-Column Clean Grid */
+.c-corp-delivery__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.c-corp-delivery__card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-md);
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-fast);
+}
+
+.c-corp-delivery__card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.c-corp-delivery__icon-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--border-radius-sm);
+  background: var(--color-primary-light);
+  border: 1px solid var(--color-primary-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.c-corp-delivery__card-title {
+  font-family: var(--font-family-headline);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-headline);
+  margin: 0 0 10px;
+  line-height: 1.35;
+}
+
+.c-corp-delivery__card-desc {
+  font-size: 13px;
+  color: var(--text-body);
+  line-height: 1.55;
+  margin: 0 0 16px;
+  flex-grow: 1;
+}
+
+.c-corp-delivery__tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-tertiary);
+  padding: 4px 8px;
+  border-radius: 2px;
+  display: inline-block;
+  margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .c-corp-delivery__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .c-corp-delivery {
+    padding: 60px 0;
+  }
+  .c-corp-delivery__grid {
+    grid-template-columns: 1fr;
+  }
+}

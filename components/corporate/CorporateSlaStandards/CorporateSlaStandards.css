@@ -1,0 +1,163 @@
+/* ==========================================================================
+   CorporateSlaStandards Component Stylesheet
+   Pure Vanilla CSS — Sharp Geometric Aesthetic (2-4px radii)
+   Executive Light Canvas with Subtle #72ac43 Green Accents
+   ========================================================================== */
+
+.c-corp-sla {
+  padding: 80px 0;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.c-corp-sla__container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.c-corp-sla__header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 50px;
+}
+
+.c-corp-sla__eyebrow {
+  display: inline-block;
+  font-family: var(--font-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  padding: 4px 10px;
+  border-radius: var(--border-radius-sm);
+  margin-bottom: 12px;
+  border: 1px solid var(--color-primary-subtle);
+}
+
+.c-corp-sla__title {
+  font-family: var(--font-family-headline);
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+  font-weight: 800;
+  color: var(--text-headline);
+  line-height: 1.2;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.c-corp-sla__subhead {
+  font-size: var(--font-size-base);
+  color: var(--text-body);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* 6-Card SLA Grid */
+.c-corp-sla__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.c-corp-sla__card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-md);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.c-corp-sla__card:hover {
+  background: #ffffff;
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.c-corp-sla__card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.c-corp-sla__icon-box {
+  width: 42px;
+  height: 42px;
+  background-color: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--border-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+.c-corp-sla__card:hover .c-corp-sla__icon-box {
+  background-color: var(--color-primary-light);
+  border-color: var(--color-primary-subtle);
+}
+
+.c-corp-sla__sla-tag {
+  font-family: var(--font-family-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-brand-navy);
+  background: var(--color-brand-navy-light);
+  padding: 3px 8px;
+  border-radius: 2px;
+}
+
+.c-corp-sla__card-title {
+  font-family: var(--font-family-headline);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text-headline);
+  line-height: 1.35;
+  margin: 0 0 10px;
+}
+
+.c-corp-sla__card-desc {
+  font-size: 13px;
+  color: var(--text-body);
+  line-height: 1.6;
+  margin: 0 0 16px;
+  flex-grow: 1;
+}
+
+.c-corp-sla__bullet {
+  font-size: 11px;
+  font-family: var(--font-family-mono);
+  font-weight: 600;
+  color: var(--color-brand-green-dark);
+  background: var(--color-brand-green-light);
+  border: 1px solid var(--color-brand-green-subtle);
+  padding: 6px 10px;
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .c-corp-sla__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .c-corp-sla {
+    padding: 60px 0;
+  }
+  .c-corp-sla__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
